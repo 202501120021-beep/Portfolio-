@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aniket Kannawar</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  background: #080c10;
+  color: #e8f4f8;
+  font-family: 'Syne', sans-serif;
+  min-height: 100vh;
+}
+body::before {
+  content:'';
+  position:fixed; inset:0;
+  background-image: linear-gradient(#1a2d3a33 1px, transparent 1px), linear-gradient(90deg, #1a2d3a33 1px, transparent 1px);
+  background-size: 55px 55px;
+  pointer-events:none; z-index:0;
+}
+
+.wrap {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 60px 32px 80px;
+  position: relative; z-index:1;
+}
+
+/* HERO */
+.hero { margin-bottom: 64px; }
+.mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem; letter-spacing: 0.3em;
+  color: #ff6b35; text-transform: uppercase;
+  margin-bottom: 14px;
+}
+h1 {
+  font-size: clamp(3rem, 10vw, 5.5rem);
+  font-weight: 800; line-height: 0.92;
+  letter-spacing: -0.03em;
+}
+h1 span { color: #00d4ff; display:block; }
+.tagline {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem; color: #6b8a9a;
+  margin-top: 20px; line-height: 1.7;
+}
+
+hr.line {
+  border: none; border-top: 1px solid #1a2d3a;
+  margin: 40px 0;
+}
+
+/* SECTIONS */
+.label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem; letter-spacing: 0.3em;
+  color: #ff6b35; text-transform: uppercase;
+  margin-bottom: 6px;
+}
+h2 {
+  font-size: 1.8rem; font-weight: 800;
+  margin-bottom: 24px; letter-spacing: -0.02em;
+}
+h2 span { color: #00d4ff; }
+
+section { margin-bottom: 60px; }
+
+/* EDU */
+.edu-name { font-size: 1rem; font-weight: 700; }
+.edu-place {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem; color: #00d4ff; margin-top: 4px;
+}
+
+/* PROJECTS */
+.proj-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.proj-card {
+  background: #0d1a24;
+  border: 1px solid #1a2d3a;
+  padding: 22px 20px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.proj-card:hover { border-color: #00d4ff; transform: translateY(-3px); }
+.proj-icon { font-size: 1.6rem; margin-bottom: 10px; }
+.proj-name { font-size: 0.95rem; font-weight: 700; margin-bottom: 6px; }
+.proj-desc {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem; color: #6b8a9a; line-height: 1.6;
+}
+.proj-type {
+  display: inline-block; margin-top: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem; letter-spacing: 0.15em;
+  padding: 2px 8px; border: 1px solid #ff6b35; color: #ff6b35;
+  text-transform: uppercase;
+}
+.proj-type.digital { border-color: #00d4ff; color: #00d4ff; }
+
+/* ACHIEVEMENTS */
+.ach-list { display: flex; flex-direction: column; gap: 12px; }
+.ach-item {
+  display: flex; align-items: flex-start; gap: 14px;
+  padding: 14px 18px;
+  background: #0d1a24; border: 1px solid #1a2d3a;
+}
+.ach-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: #ff6b35; flex-shrink: 0; margin-top: 5px;
+}
+.ach-text { font-size: 0.88rem; line-height: 1.5; }
+.ach-text b { color: #00d4ff; }
+
+/* FOOTER */
+footer {
+  border-top: 1px solid #1a2d3a;
+  padding-top: 28px; margin-top: 20px;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 10px;
+}
+.footer-name {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem; color: #00d4ff; font-weight: 500;
+}
+.footer-copy {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem; color: #1a2d3a;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="mono">// Data Science Engineering</div>
+    <h1>Aniket<span>Kannawar</span></h1>
+    <p class="tagline">
+      B.Tech Data Science Engineering · MIT Academy of Engineering, Pune<br>
+      Building physical &amp; digital products that solve real problems.
+    </p>
+  </div>
+
+  <hr class="line">
+
+  <!-- EDUCATION -->
+  <section>
+    <div class="label">Education</div>
+    <h2>Where I <span>Study</span></h2>
+    <div class="edu-name">B.Tech — Data Science Engineering</div>
+    <div class="edu-place">MIT Academy of Engineering (MIT AOE), Pune</div>
+  </section>
+
+  <hr class="line">
+
+  <!-- PROJECTS -->
+  <section>
+    <div class="label">Projects</div>
+    <h2>What I've <span>Built</span></h2>
+    <div class="proj-grid">
+      <div class="proj-card">
+        <div class="proj-icon">🤖</div>
+        <div class="proj-name">Medical AI Chatbot</div>
+        <div class="proj-desc">An AI-powered chatbot designed to assist with medical queries and symptom guidance.</div>
+        <span class="proj-type digital">Digital</span>
+      </div>
+      <div class="proj-card">
+        <div class="proj-icon">🔐</div>
+        <div class="proj-name">Digital Lock System</div>
+        <div class="proj-desc">A hardware-based secure digital lock system with electronic authentication.</div>
+        <span class="proj-type">Physical</span>
+      </div>
+    </div>
+  </section>
+
+  <hr class="line">
+
+  <!-- ACHIEVEMENTS -->
+  <section>
+    <div class="label">Achievements</div>
+    <h2>Wins & <span>Recognition</span></h2>
+    <div class="ach-list">
+      <div class="ach-item">
+        <div class="ach-dot"></div>
+        <div class="ach-text"><b>Engineering Entrance Exams</b> — Qualified various engineering entrance examinations</div>
+      </div>
+      <div class="ach-item">
+        <div class="ach-dot"></div>
+        <div class="ach-text"><b>Olympiads</b> — Cracked multiple competitive Olympiads</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-name">Aniket Kannawar · MIT AOE</div>
+    <div class="footer-copy">© 2026</div>
+  </footer>
+
+</div>
+</body>
+</html>
